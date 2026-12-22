@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.ipynb_checkpoints/
+data/analytics_ready.csv
+data/ecommerce_sales.db
+data/cleaned_online_retail.csv
